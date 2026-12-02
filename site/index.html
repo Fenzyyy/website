@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141311">
+  <meta name="description" content="Шейхи ГУАПа — студенческая команда разработчиков. Веб, интерфейсы и прототипы.">
+  <title>Шейхи ГУАПа — команда разработчиков</title>
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="contacts.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="#home" aria-label="Шейхи ГУАПа, главная">
+        <img src="assets/monogram.svg" width="38" height="38" alt="">
+        <span>Шейхи ГУАПа</span>
+      </a>
+      <nav class="navigation" aria-label="Основное меню">
+        <a href="#home" aria-current="location">Главная</a>
+        <a href="#about">О команде</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header-cta" href="#contacts">Написать нам</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-frame">
+        <img class="hero-photo" src="assets/team.webp" alt="Трое участников команды в белых и чёрном нарядах с золотой отделкой на фоне небоскрёбов" width="1280" height="960" fetchpriority="high">
+        <div class="hero-content">
+          <p class="eyebrow"><span aria-hidden="true"></span> Команда разработчиков</p>
+          <h1 id="hero-title">Шейхи<br><em>ГУАПа</em></h1>
+          <p class="hero-description">Превращаем идеи в сайты, интерфейсы и прототипы, которые можно открыть и попробовать.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#gallery">Смотреть галерею</a>
+            <a class="hero-link" href="#about">О команде</a>
+          </div>
+        </div>
+        <div class="photo-credit"><span aria-hidden="true"></span> Фото команды</div>
+      </div>
+    </section>
+
+    <section class="about shell section" id="about" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title">О команде</h2>
+      </div>
+      <div class="about-copy">
+        <p>Мы — студенческая команда разработчиков из ГУАПа. Любим задачи, которые можно разобрать на части и собрать в работающий прототип. Начинаем с вопроса, что человек должен суметь сделать на сайте. Затем рисуем экран, пишем код и проверяем, удобно ли пользоваться результатом с телефона.</p>
+        <p>В оформлении этой страницы мы обыграли название «Шейхи ГУАПа» с помощью золотых деталей и нашего командного фото. В работе нам нравится момент, когда черновой эскиз оживает и его можно дать кому-то попробовать.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="gallery" aria-labelledby="gallery-title">
+      <div class="shell">
+        <div class="gallery-heading">
+          <div>
+            <p class="eyebrow"><span aria-hidden="true"></span> Галерея</p>
+            <h2 id="gallery-title">Чем занимаемся</h2>
+          </div>
+          <p>Три направления, которые нам интересно соединять в одном проекте.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="assets/development.webp" alt="Экран ноутбука с открытым редактором кода" width="480" height="344" loading="lazy">
+            <figcaption><h3>Веб-разработка</h3><p>Страницы, формы и интерактив.</p></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/interface.webp" alt="Блокнот с эскизами веб-интерфейса" width="480" height="344" loading="lazy">
+            <figcaption><h3>Интерфейсы</h3><p>Эскизы экранов и сценарии пользователя.</p></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/prototype.webp" alt="Руки собирают электронный прототип на рабочем столе" width="480" height="344" loading="lazy">
+            <figcaption><h3>Прототипирование</h3><p>Сборка и проверка идей на практике.</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts shell section" id="contacts" aria-labelledby="contacts-title">
+      <div class="contact-intro">
+        <p class="eyebrow"><span aria-hidden="true"></span> Контакты</p>
+        <h2 id="contacts-title">Давайте<br>обсудим идею</h2>
+        <p>Расскажите, что хотите сделать или попробовать вместе.</p>
+        <address class="contact-links">
+          <a data-contact="email" href="mailto:example@example.com">example@example.com</a>
+          <a data-contact="phone" href="tel:+79991234567">+7 (999) 123-45-67</a>
+        </address>
+        <p class="demo-label" data-demo-only>Демонстрационные контакты</p>
+      </div>
+
+      <form class="contact-form" id="contact-form" method="post">
+        <div class="form-fields">
+          <div class="field">
+            <label for="contact-name">Имя</label>
+            <input id="contact-name" name="name" autocomplete="name" placeholder="Как к вам обращаться?" maxlength="100" required aria-describedby="name-error">
+            <p class="field-error" id="name-error" hidden>Введите имя.</p>
+          </div>
+          <div class="field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required aria-describedby="email-error">
+            <p class="field-error" id="email-error" hidden>Введите email с символом @, например you@example.com.</p>
+          </div>
+          <div class="field field-message">
+            <label for="contact-message">Сообщение</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="Пара слов о вашей идее" maxlength="1500" required aria-describedby="message-error"></textarea>
+            <p class="field-error" id="message-error" hidden>Введите сообщение.</p>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="button button-gold" aria-describedby="form-help" disabled>Проверить форму</button>
+          <p id="form-help">Демонстрационный режим</p>
+        </div>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <noscript><p class="form-status">Для проверки формы включите JavaScript или воспользуйтесь ссылкой на email.</p></noscript>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <div class="footer-brand">
+        <a class="brand" href="#home">
+          <img src="assets/monogram.svg" width="38" height="38" alt="">
+          <span>Шейхи ГУАПа</span>
+        </a>
+        <p>© 2026 Шейхи ГУАПа</p>
+      </div>
+      <div class="footer-contacts">
+        <a data-contact="email" href="mailto:example@example.com">example@example.com</a>
+        <a data-contact="phone" href="tel:+79991234567">+7 (999) 123-45-67</a>
+      </div>
+      <div class="social-links" aria-label="Социальные сети">
+        <a data-contact="telegram" href="https://t.me/" aria-label="Telegram" title="Telegram" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.7 4.7 3.4 11.4c-1.2.5-1.2 1.1-.2 1.4l4.4 1.4 1.7 5c.2.5.1.7.7.7.4 0 .6-.2.8-.4l2.2-2.1 4.6 3.4c.9.4 1.5.2 1.7-.9l3-14.2c.3-1.2-.5-1.7-1.6-1Zm-2.3 3.1-8.6 7.8-.3 2.8-1.2-4.1 9.6-6.1c.5-.3.9-.5.5-.4Z"/></svg>
+        </a>
+        <a data-contact="vk" href="https://vk.com/" aria-label="ВКонтакте" title="ВКонтакте" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.9 18.5c-6.5 0-10.2-4.5-10.4-12H5.8c.1 5.5 2.6 7.8 4.6 8.3V6.5h3.1v4.7c2-.2 4.2-2.4 4.9-4.7h3.1a9.3 9.3 0 0 1-4.5 6.1 9.8 9.8 0 0 1 5.3 5.9h-3.4c-.8-2.2-2.6-3.9-5.4-4.1v4.1h-.6Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
